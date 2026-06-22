@@ -22,7 +22,7 @@
     "url": "https://github.com/bithavoc/express-winston.git"
   },
   "bugs": {
-    "url": "http://github.com/bithavoc/express-winston/issues",
+    "url": "https://github.com/bithavoc/express-winston/issues",
     "email": "im@bithavoc.io"
   },
   "main": "index.js",
